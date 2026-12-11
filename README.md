@@ -1,115 +1,34 @@
-# Hey, I'm Ayush Tiwari 👋
+Hey, I'm Ayush Tiwari 👋
+Aspiring Software Developer | AI & Robotics Enthusiast
 
-### Aspiring Software Developer | AI & Robotics Enthusiast
+I'm an engineering student who likes building things with code, exploring emerging technologies and solving real-world problems. Right now I'm focused on software development, AI, robotics and open source.
 
-I'm an engineering student passionate about building things with code, exploring emerging technologies, and solving real-world problems.
+🎓 B.Tech student at Thadomal Shahani Engineering College
+📚 Pursuing a BS in Data Science from IIT Madras
+💻 Working with C++, Python and web development
+🤖 Building robotics and intelligent-systems projects
+🌱 Preparing for GSoC 2027 and contributing to open source
+🛠️ Tech Stack
 
-Currently exploring **Software Development, Artificial Intelligence, Robotics, and Open Source** while continuously improving my problem-solving and development skills.
+Show Image Show Image Show Image Show Image Show Image Show Image Show Image Show Image Show Image
 
-- 🎓 B.Tech student at Thadomal Shahani Engineering College
-- 📚 Pursuing BS in Data Science from IIT Madras
-- 💻 Exploring C++, Python, Web Development and AI
-- 🤖 Building projects in robotics and intelligent systems
-- 🌱 Preparing for **GSoC 2027** and exploring open-source contributions
-- 🎯 Focused on becoming a better developer through consistent learning and building
+🚀 Featured Projects
+Project	What it is	Stack
+Stock Price Analyzer	Terminal-based stock analysis and portfolio simulator with CSV data handling and transaction history	C++
+Central Limit Theorem Simulation	Sampling-distribution experiments showing how sample means behave as sample size grows	Python, NumPy, Matplotlib
+ProbTutor AI	AI probability tutor that finds student misconceptions through Bayesian reasoning (JEE and aptitude use cases)	Python
+RoboSoccer Robot 🤖	Manually controlled soccer robot for competitions: motor control, drive system and kicking mechanism	ESP32
+Roamio	Community-driven travel startup concept. Real People. Real Plans.	Concept
+🌱 Open Source
 
----
+I'm working toward Google Summer of Code 2027. I'm currently exploring ML4SCI's DeepLense AI Scientist, a multi-agent framework for dark matter gravitational lensing, and learning how real codebases, reviews and CI workflows operate.
 
-## 🛠️ Tech Stack
+Goals: understand large codebases, make meaningful contributions, and learn from experienced maintainers.
 
-**Languages**
+📊 GitHub Stats
 
+Show Image Show Image
 
-\
+🤝 Let's Connect
 
-
-**Web Development**
-
-\
-
-
-**Tools & Technologies**
-
-
-\
-
-
----
-
-## 🚀 Featured Projects
-
-### 1. Stock Price Analyzer (C++)
-
-A terminal-based stock analysis and portfolio simulation application.
-
-- CSV-based data handling
-- Object-oriented C++ architecture
-- Portfolio simulation and transaction history
-
-[View Repository](https://github.com/ayush31052007-boop/stock-price-analyzer-cpp)
-
-### 2. ProbTutor AI
-
-An AI-powered probability tutor designed to identify student misconceptions through Bayesian reasoning.
-
-- Root-cause analysis of probability mistakes
-- Adaptive questioning approach
-- Designed around JEE, quantitative aptitude and related learning scenarios
-
-### 3. RoboSoccer Robot 🤖
-
-A robotics project focused on designing and developing manually controlled soccer robots for competitions.
-
-- ESP32-based control system
-- Motor control and drive mechanism
-- Hardware integration and kicking mechanism
-
-### 4. Roamio
-
-A travel and community-oriented startup concept built around real people and shared experiences.
-
-- Community-driven travel experience
-- Membership-based business model
-- Focus on connecting people through real-world plans
-
-**Tagline:** Real People. Real Plans.
-
-### 5. Central Limit Theorem Simulation
-
-A statistics-focused simulation project exploring the Central Limit Theorem.
-
-- Statistical experimentation
-- Sampling distributions
-- Understanding how sample means behave across repeated samples
-
----
-
-## 📊 GitHub Statistics
-
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=ayush31052007-boop&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=ayush31052007-boop\&show_icons=true\&theme=github_dark\&hide_border=true\&include_all_commits=true)" height="165" alt="GitHub statistics" />   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=ayush31052007-boop&layout=compact&theme=github_dark&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=ayush31052007-boop\&layout=compact\&theme=github_dark\&hide_border=true)" height="165" alt="Most used languages" /> \</p>
-
----
-
-## 🌱 Open Source Journey
-
-I'm actively working towards becoming a better open-source contributor.
-
-My current goals:
-
-- Understand real-world codebases and development workflows.
-- Make meaningful contributions to open-source projects.
-- Improve my coding, debugging and problem-solving abilities.
-- Prepare for **Google Summer of Code 2027 (GSoC)**.
-- Learn from experienced developers and collaborate with the community.
-
-I believe the best way to learn software development is by building, contributing, and continuously improving.
-
----
-
-## 🤝 Let's Connect
-
-I'm always interested in collaborating on interesting projects, exploring new technologies, and connecting with fellow developers.
-
-- GitHub: [@ayush31052007-boop](https://github.com/ayush31052007-boop)
-
-**Thanks for visiting my profile!** ⭐
+I'm always up for collaborating on interesting projects. Find me on GitHub: @ayush31052007-boop. (Add LinkedIn or email here.)
