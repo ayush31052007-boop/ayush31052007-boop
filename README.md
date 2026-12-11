@@ -57,4 +57,4 @@ Goals: understand large codebases, make meaningful contributions, and learn from
 
 ## 🤝 Let's Connect
 
-I'm always up for collaborating on interesting projects. Find me on GitHub: [@ayush31052007-boop](https://github.com/ayush31052007-boop). *(Add LinkedIn or email here.)*
+I'm always up for collaborating on interesting projects. Find me on GitHub: [@ayush31052007-boop](https://github.com/ayush31052007-boop). 
