@@ -8,7 +8,7 @@ I'm an engineering student who likes building things with code, exploring emergi
 - 📚 Pursuing a BS in Data Science from IIT Madras
 - 💻 Working with C++, Python and web development
 - 🤖 Building robotics and intelligent-systems projects
-- 🌱 Preparing for **GSoC 2027** and contributing to open source
+- 🌱 Contributing to open source
 
 ---
 
@@ -38,14 +38,6 @@ I'm an engineering student who likes building things with code, exploring emergi
 
 ---
 
-## 🌱 Open Source
-
-I'm working toward **Google Summer of Code 2027**. I'm currently exploring [ML4SCI's DeepLense AI Scientist](https://github.com/ML4SCI/DeepLense-AI-Scientist), a multi-agent framework for dark matter gravitational lensing, and learning how real codebases, reviews and CI workflows operate.
-
-Goals: understand large codebases, make meaningful contributions, and learn from experienced maintainers.
-
----
-
 ## 📊 GitHub Stats
 
 <p align="center">
@@ -57,4 +49,4 @@ Goals: understand large codebases, make meaningful contributions, and learn from
 
 ## 🤝 Let's Connect
 
-I'm always up for collaborating on interesting projects. Find me on GitHub: [@ayush31052007-boop](https://github.com/ayush31052007-boop). 
+I'm always up for collaborating on interesting projects. Find me on GitHub: [@ayush31052007-boop](https://github.com/ayush31052007-boop) linkedin : ([Ayush tiwari](https://www.linkedin.com/in/ayush-tiwari-44a923379/))
