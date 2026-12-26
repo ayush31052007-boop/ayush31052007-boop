@@ -2,7 +2,7 @@
 
 ### Aspiring Software Developer | AI & Robotics Enthusiast
 
-I'm an engineering student who likes building things with code, exploring emerging technologies and solving real-world problems. Right now I'm focused on software development, AI, robotics and open source.
+I'm an engineering student who likes building things with code, exploring emerging technologies and solving real-world problems. Right now I'm focused on software development, AI, robotics and open source
 
 - 🎓 B.Tech student at Thadomal Shahani Engineering College
 - 📚 Pursuing a BS in Data Science from IIT Madras
